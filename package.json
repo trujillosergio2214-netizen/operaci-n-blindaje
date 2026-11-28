@@ -1,0 +1,9 @@
+{
+  "name": "cartelera-mirador",
+  "version": "1.0.0",
+  "description": "App del Colegio Mirador (con fallos a propósito) para el proyecto de seguridad web",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22.5" },
+  "dependencies": { "bcryptjs": "^2.4.3", "express": "^4.19.2" }
+}

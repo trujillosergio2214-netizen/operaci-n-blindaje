@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cartelera del Colegio Mirador</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Cartelera del Colegio Mirador</h1><span id="saludo"></span></header>
+  <main>
+    <section id="acceso">
+      <h2>Ingresar</h2>
+      <form id="form-login">
+        <input id="login-usuario" placeholder="Usuario" required>
+        <input id="login-clave" type="password" placeholder="Clave" required>
+        <button>Entrar</button>
+      </form>
+      <h2>Crear cuenta</h2>
+      <form id="form-registro">
+        <input id="reg-usuario" placeholder="Usuario" required>
+        <input id="reg-clave" type="password" placeholder="Clave (mín. 10 caracteres)" minlength="10" required>
+        <input id="reg-edad" type="number" placeholder="Edad" required>
+        <button>Registrarme</button>
+      </form>
+      <p id="mensaje"></p>
+    </section>
+
+    <section id="panel" hidden>
+      <button id="salir">Salir</button>
+      <h2>Avisos</h2>
+      <ul id="lista-avisos"></ul>
+      <form id="form-aviso"><input id="texto-aviso" placeholder="Escribe un aviso" required><button>Publicar</button></form>
+
+      <h2>Mis notas</h2>
+      <ul id="lista-notas"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
